@@ -1,0 +1,103 @@
+#p1 {
+    text-align: right;
+    font-style: italic;
+}
+#p2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+#p3 {
+    font-size: 120%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#p4 {
+    font-weight: bold;
+    text-shadow: -3px 3px 3px green;
+}
+div{
+    height: 200px;
+    width: 400px;
+    border-radius: 10px;
+    display: inline-block;
+}
+#fondoverde {
+    background-color: lightgreen;
+}
+#fondoazul {
+    background-color: lightblue;
+}
+#fondorosa {
+    background-color: lightpink;
+}
+#div1 {
+    background-color: red;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+}
+#div2 {
+    background-color: green;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+}
+#div3 {
+    background-color: blue;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+}
+#div4 {
+    background-color: red;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+    display: block;
+}
+#div5 {
+    background-color: green;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+    display: block;
+}
+#div6 {
+    background-color: blue;
+    color: white;
+    text-decoration: underline;
+    height: 50px;
+    width: 100px;
+    border-radius: 0;
+}
+#div7 {
+    color: white;
+    text-decoration: underline;
+    height: 10px;
+    width: 20px;
+    border-radius: 0;
+}
+#div8 {
+    color: white;
+    text-decoration: underline;
+    height: 10px;
+    width: 10px;
+    border-radius: 0;
+}
+#div9 {
+    color: white;
+    text-decoration: underline;
+    height: 10px;
+    width: 10px;
+    border-radius: 0;
+}
+

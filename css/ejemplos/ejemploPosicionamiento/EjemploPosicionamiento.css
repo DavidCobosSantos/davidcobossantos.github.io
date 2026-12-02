@@ -10,3 +10,13 @@ div{
     top: 20px;
     left: 40px;
 }
+#difAbsolute {
+    position: absolute;
+    background-color: yellow;
+    top: 100px;
+    left: 25px;
+}
+#difFixed{
+    position: fixed;
+    background-color: orange;
+}
