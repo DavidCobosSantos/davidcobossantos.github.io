@@ -14,11 +14,12 @@
     font-weight: bold;
     text-shadow: -3px 3px 3px green;
 }
-div{
+.bloquegrande{
     height: 200px;
     width: 400px;
     border-radius: 10px;
     display: inline-block;
+    vertical-align: top;
 }
 #fondoverde {
     background-color: lightgreen;
@@ -29,75 +30,31 @@ div{
 #fondorosa {
     background-color: lightpink;
 }
-#div1 {
+.bloque-pequenio{
+    color: white;
+    width: 100px;
+    height: 50px;
+}
+.fondo-rojo{
     background-color: red;
-    color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
 }
-#div2 {
-    background-color: green;
-    color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
-}
-#div3 {
+.fondo-azul{
     background-color: blue;
-    color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
 }
-#div4 {
-    background-color: red;
-    color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
+.fondo-verde{
+    background-color: green;
+}
+.en-fila{
+    display: inline-block;
+}
+.en-columna{
     display: block;
 }
-#div5 {
-    background-color: green;
+.color-blanco-y-sin-subrayado{
     color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
-    display: block;
+    text-decoration: none;
 }
-#div6 {
-    background-color: blue;
-    color: white;
-    text-decoration: underline;
-    height: 50px;
-    width: 100px;
-    border-radius: 0;
+.color-blanco-y-sin-subrayado:hover{
+    font-weight: bold;
+    color: red;
 }
-#div7 {
-    color: white;
-    text-decoration: underline;
-    height: 10px;
-    width: 20px;
-    border-radius: 0;
-}
-#div8 {
-    color: white;
-    text-decoration: underline;
-    height: 10px;
-    width: 10px;
-    border-radius: 0;
-}
-#div9 {
-    color: white;
-    text-decoration: underline;
-    height: 10px;
-    width: 10px;
-    border-radius: 0;
-}
-
