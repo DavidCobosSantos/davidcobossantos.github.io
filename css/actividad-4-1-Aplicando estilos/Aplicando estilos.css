@@ -58,3 +58,10 @@
     font-weight: bold;
     color: red;
 }
+.imagen{
+    background-image: url("https://images.ecestaticos.com/IDPOpCtpT77gMfYDzQd6SMkJKzI=/0x0:2097x1430/557x418/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F614%2F40c%2Ff02%2F61440cf024b55a412a97e4c4c59fffbd.jpg");
+    background-repeat: repeat;
+    background-position: left top;
+    border: 2px solid black;
+    background-size: cover;
+}
