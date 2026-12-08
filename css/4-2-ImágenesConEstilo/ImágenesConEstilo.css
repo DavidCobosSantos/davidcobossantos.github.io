@@ -1,0 +1,25 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-size: 50px;
+    border-style: solid;
+    background-image: url("https://img.magnific.com/vector-gratis/hermosa-casa_24877-50819.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.cuadro1 {
+    border-width: 5px;
+    border-color: red;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.cuadro2 {
+    border-width: 15px;
+    border-color: blue;
+    background-position: left bottom;
+    background-repeat: repeat-x;
+}
+.cuadro3 {
+    border-width: 10px 20px;
+    border-color: green;
+    background-position: right top;
+    background-repeat: repeat-y;
+}
