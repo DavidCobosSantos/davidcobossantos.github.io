@@ -6,20 +6,20 @@ table{
 }
 td {
     border: 1px solid;
+    padding: 10px;
 }
 .cajitas {
     border: 1px solid black;
     width: 110px;
-    text-align: center ;
-    margin: 1px 1px;
-    display: inline-block;
+    text-align: center;
     padding: 1px;
 }
 .caja {
     border: 1px solid black;
-    text-align: center;
     margin: auto;
     width: fit-content;
-    padding: 1px;
-
+    padding: 2px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
 }
