@@ -1,7 +1,6 @@
-table{
+#t2{
     border: 1px solid black;
     width: 50%;
-    text-align: center;
     margin: auto;
 }
 td {
@@ -10,9 +9,8 @@ td {
 }
 .cajitas {
     border: 1px solid black;
-    width: 110px;
-    text-align: center;
-    padding: 1px;
+    width: 95px;
+    padding: 10px;
 }
 .caja {
     border: 1px solid black;
