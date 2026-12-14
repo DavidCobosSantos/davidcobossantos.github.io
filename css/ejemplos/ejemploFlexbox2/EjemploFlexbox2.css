@@ -1,0 +1,50 @@
+.container {
+    display: flex;
+    align-items: center; /* Valor general para los elementos */
+    height: 300px;
+    width: 50%;
+    border: 2px solid blue;
+}
+
+.item{
+    background-color: lightgrey;
+    border: 10px solid black;
+    margin: 5px;
+    width: 100%;
+}
+.item1 {
+    align-self: flex-start; /* Alinea este elemento en la parte superior. */
+    border: black;
+}
+.item2 {
+    align-self: flex-end; /* Alinea este elemento en la parte inferior */
+    border: black;
+
+}
+.item3 {
+    align-self: center; /* Alinea este elemento en el centro */
+    border: black;
+
+}
+.item4 {
+    align-self: stretch; /* Estira este elemento verticalmente */
+    border: black;
+
+}
+.item5 {
+    align-self: auto; /* Usa el especificado en el contenedor */
+    border: black;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: blue;
+    padding: 10px;
+    margin: 20px 0;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+}
